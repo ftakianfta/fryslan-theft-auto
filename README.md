@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  Versie 1.2.0 &nbsp;·&nbsp; 401 MB &nbsp;·&nbsp; Windows 10 en 11 &nbsp;·&nbsp; niets installeren
+  Versie 1.3.0 &nbsp;·&nbsp; 401 MB &nbsp;·&nbsp; Windows 10 en 11 &nbsp;·&nbsp; niets installeren
 </p>
 
 <p align="center">

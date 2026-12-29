@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ftakianfta/fryslan-theft-auto/releases/latest/download/Fryslan.Theft.Auto.zip"><img src="beelden/knop-download.png" alt="Gratis downloaden" height="56"></a>
+  <a href="https://github.com/ftakianfta/fryslan-theft-auto/releases/download/v1.3.0/Fryslan.Theft.Auto.v.1.3.0.zip"><img src="beelden/knop-download.png" alt="Gratis downloaden" height="56"></a>
 </p>
 
 <p align="center">
@@ -71,7 +71,7 @@ Reken op ruim een uur. Hoe het afloopt, staat hier niet.
 
 ## Zo speel je het
 
-1. [Download het ZIP-bestand](https://github.com/ftakianfta/fryslan-theft-auto/releases/latest/download/Fryslan.Theft.Auto.zip).
+1. [Download het ZIP-bestand](https://github.com/ftakianfta/fryslan-theft-auto/releases/download/v1.3.0/Fryslan.Theft.Auto.v.1.3.0.zip).
 2. Klik er met rechts op en kies **Alles uitpakken**.
 3. Open de map en dubbelklik op `Fryslan-Theft-Auto.exe`.
 
